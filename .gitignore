@@ -1,0 +1,14 @@
+# Build output
+target/
+
+# Secrets, in case one is ever saved here
+.env
+.env.*
+*.key
+
+# Local settings
+.claude/settings.local.json
+.DS_Store
+
+# Claude Code MCP config: holds paths specific to this machine
+.mcp.json
